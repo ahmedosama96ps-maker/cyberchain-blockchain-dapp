@@ -1,0 +1,8 @@
+{
+  "name": "cyberchain-e2e",
+  "private": true,
+  "type": "module",
+  "scripts": { "test": "node browser-flow.mjs" },
+  "dependencies": { "ethers": "6.17.0", "playwright-core": "1.66.0" },
+  "overrides": { "ws": "^8.23.3" }
+}
